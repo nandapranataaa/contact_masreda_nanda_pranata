@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #2c3e50, #4a6491);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.time {
+    font-weight: 600;
+}
+
+.status-icons {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.status-icons i {
+    font-size: 10px;
+}
+
+/* iPhone Screen */
+.iphone-screen {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a2980, #26d0ce);
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* iPhone Home Indicator */
+.iphone-home-indicator {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 134px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 3px;
+}
+
+/* Your Container Inside iPhone */
+.container {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.container:hover {
+    transform: none; /* Remove hover effect inside iPhone */
+}
+
+/* Dynamic Island Effect */
+.dynamic-island {
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 35px;
+    background: rgba(0, 0, 0, 0.95);
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    z-index: 5;
+}
+
+.dynamic-island i {
+    color: white;
+    font-size: 12px;
+}
+
+/* Volume Buttons */
+.iphone-volume {
+    position: absolute;
+    left: -12px;
+    top: 120px;
+    width: 3px;
+    height: 60px;
+    background: #222;
+    border-radius: 2px;
+}
+
+.iphone-volume::before {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 100px;
+    width: 3px;
+    height: 40px;
+    background: #222;
+    border-radius: 2px;
+}
+
+/* Power Button */
+.iphone-power {
+    position: absolute;
+    right: -12px;
+    top: 140px;
+    width: 3px;
+    height: 80px;
+    background: #222;
+    border-radius: 2px;
+}
+
+/* Rest of your original styles with some adjustments */
+.header {
+    background: linear-gradient(to right, #1a2980, #26d0ce);
+    color: white;
+    padding: 60px 20px 25px 20px; /* More top padding for notch */
+    text-align: center;
+    position: relative;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.profile-section {
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f0f8ff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+.profile-name {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a2980;
+    margin-bottom: 8px;
+}
+
+.profile-desc {
+    font-size: 1rem;
+    color: #666;
+    text-align: center;
+    line-height: 1.5;
+    max-width: 300px;
+}
+
+.contact-section {
+    padding: 25px 20px;
+    padding-bottom: 60px; /* Space for home indicator */
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1a2980;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s;
+    border: 1px solid #eaeaea;
+}
+
+.contact-item:hover {
+    background-color: #eef7ff;
+    transform: translateX(5px);
+    border-color: #26d0ce;
+}
+
+.contact-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.email .contact-icon { background-color: #d44638; }
+.instagram .contact-icon { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.tiktok .contact-icon { background-color: #000000; }
+.youtube .contact-icon { background-color: #ff0000; }
+.whatsapp .contact-icon { background-color: #25d366; }
+
+.contact-text {
+    flex: 1;
+}
+
+.contact-label {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 3px;
+}
+
+.contact-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a2980;
+}
+
+.footer {
+    padding: 15px;
+    text-align: center;
+    background-color: #f8f9fa;
+    color: #666;
+    font-size: 0.9rem;
+    border-top: 1px solid #eee;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.made-by {
+    font-weight: 600;
+    color: #1a2980;
+}
